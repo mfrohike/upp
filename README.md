@@ -1311,19 +1311,19 @@ footer{background:#0E0716;border-top:1px solid var(--borde);padding:56px 0 0;mar
    <aside class="agenda">
    <div class="panel panel-ultimo">
    <h3>Último resultado</h3>
-   <div class="resultado-meta">Liga 26/27 · Jornada 12 · Iván Helguera (Villalobón)</div>
+   <div class="resultado-meta">Liga 26/27 · Jornada 13 · Sergio Asenjo</div>
    <div class="resultado">
-   <div>
-   <span id="res-rival-escudo"></span>
-   <div class="n">CD Villalobón</div>
-   </div>
-   <div class="marcador">0–0</div>
    <div>
    <img class="crest" src="" data-escudo alt="Escudo CD Unión Popular de Palencia">
    <div class="n">UP Palencia</div>
    </div>
+   <div class="marcador">2–0</div>
+   <div>
+   <span id="res-rival-escudo"></span>
+   <div class="n">CD Jóvenes Promesas</div>
    </div>
-   <div class="resultado-goles">Sin goles en el campo del líder · tercera portería a cero seguida</div>
+   </div>
+   <div class="resultado-goles">⚽ Marco 55' · Omar 81'</div>
    </div>
    <details class="colapsable" open>
    <summary><h3>⚽ Partidos</h3></summary>
@@ -1420,7 +1420,7 @@ footer{background:#0E0716;border-top:1px solid var(--borde);padding:56px 0 0;mar
    <div class="jor-descansa" id="jor-descansa"></div>
    </div>
    <div class="panel panel-clasif">
-   <h3>Clasificación · 1ª Provincial 26/27 <span class="clasif-jor">Tras la jornada 12</span></h3><div class="clasif-scroll">
+   <h3>Clasificación · 1ª Provincial 26/27 <span class="clasif-jor">Tras la jornada 13</span></h3><div class="clasif-scroll">
    <table class="clasif">
    <thead><tr>
    <th>Pos</th><th>Equipo</th>
@@ -1730,7 +1730,7 @@ const ESCUDOS_RIVALES = {
   "AD Villada": "data:image/png;base64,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",
   "CDF San Antonio": "data:image/png;base64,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",
   "CD San Telmo": "data:image/png;base64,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",
-  "CD Aguilar": "data:image/png;base64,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",
+  "CD Atlético Aguilar": "data:image/png;base64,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",
   "CD Cervera": "data:image/png;base64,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",
   "CD Jóvenes Promesas": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAABICAMAAACUesbtAAAAwFBMVEUlIyYgHiEmISojICRRT1Genp74+Pignp9CPEJgXV9PFE/f3uA/PEBAPUEAAFVAPz9/fYBxjXGZmcyqxsbAv8L9/f0AAAAaFRoiHCMSDBIoJClKSUro6OjJyMk3NTdXVVeIh4inpqfY19e3t7hpZ2mXlpd3d3ceGCCAfoE8PDxVVVUXFBhfW2AaGBsVFBZ5eXkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADzIgo8AAAAMHRSTlNimy7bJAsE/1X/Df7++gP//wkFCf/+AP7+/vv+/v79/v7+/v7//v79/wYDsf/NUgo3sS01AAAEjElEQVR42p2XiZqiOBCAg2gfc+ydBHKQO07rqu//dlsFEsBG3Zn6VBT8qTOVgrBP8sGIGKQRHUrNVoTA+/KyPHep900vrVEgutmywyq4rQ5LhQ2C8G7fKYjnFfsy+8O2GsAP9iaqhUIx6BNN+y+CmouFykpcenDDKs7nZNX2wnkBmwpuP9pTNQ1qA1P/ql2QhI3XiAyDRM5HsHkr5BvYg2rIhW0kpUpWf1+5TtFBbDuBYCw7HAAmgjcCbSWg1OLlXJMdOi5Hjv4oIBdJbPCuu0pazr/LDTuAiVUnUSBrdS32ww+UbvJR0CAq8kbqSEPLpQWfCftTcJR2CGXDJ5mBnqoMB02pAzDUGNUtqOrL5CqiyAxUeNgL2oPfVIdRJbxdF74EA4CqBztqzgBW0a6L5HdBC/rYydN1maXjFgxHSEdHfx709QvZiHhHHphKuw0hTfvzwaESwfvSmimPSzASUjX7dWovRBuH9bif5TFwBFMFIL8vXQaBVVLHnA2U7PUAnxWppVkVrFYjseUMhdsNn+MBwHtpfCi6JuKXQC8I+m0t9Sag5yq64IO1QesUfXbUZh+dMtoFF6JOmSalo6Jfe9BbR3XC5eySS/CyPsVgtc6BpmSdtS5BjJLDOxlvLSwygZ1Cg7KgHSbJ0uCyjimYVxtVTjTHIFOCC9Em4x3oD9ooqjoEfXIqpKQofDjrpbcq2Jy8Dplape0rnE3GpgCnrckhOQQHH32AO1EwNzoKanLQwUUNPwIFXpugUwgGnVdwodcovv5KVMHHksf0u3wuRpV0nPQVhOptv3nvNTQvoeGLhGbu4BjhgoVj4H2ZjgVwDCWnDZf4pRuqmRouuO4XtGgdmgctMF7/HE6kSqPdkk8gWmTapgf/APAV7wygHc07EvJjBPMd8MdVI4JubCsVOb+PoHsK7kthxzPZfJ8K9xlYYoOtY1eXXUa2z8D3kkbYO0pYIXyPQcHHQOojbgG2rM6npo45TxVu5bIUUvcYnFw0uAXsph6Qn4CxuLjFGaB6HcHwBHQl/bA/HtjZFFulfwSW6SCecUeGnXWyNT8A3WTpxzBZVSWuXj4ATZhiOoCbaacz7i6o5VQ2MGghyI5uHp47YLRlSV2HQKCnVMpAxQr4OgsNDABfBlPnKp1c1ZjmCl/GsfMwrx7p5JqpqiiU536UHDSyY+kDulv1MaZZ8keN7MK+iLK4Im/4DdjAXjjmsNsMs+ugEeITS8vs+Gew1EiuZqM1ystpig+vb00tVRpOuyUI8ZmMzUuN0MTyraGTRvg2q/Whr15B28bZOmTsFmRHO7npZqApubJHtgbuJjc9klcwFs4VBxfghW2bMJGWvgPolSx26sVTxEwjBkgXa2FggSE+d3Y2L5RHgSUITyDzGSThyC31ZMOCW4D9w8NEqiyL0/Rrd/78bLUk9epcc8t9AsHasDJIfeI+g2zTuFsuCMKeg2x7sksu7Tfsf4AfbHc0asbl03YRz7saf8MQ/TN1zOrl3qPu2mlxNdeJe/9YP80uR9wOVAQzfw5EpSl062Y+1IjPkk3fddflP8ioffoqUMl/AAAAAElFTkSuQmCC",
   "CD Dueñas": "data:image/png;base64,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",
@@ -1788,7 +1788,7 @@ const ALIAS_ESCUDOS = {
   "UD Barruelo":"UP Barruelo",
   "CD San Antonio":"CDF San Antonio", "Jóvenes Promesas":"CD Jóvenes Promesas",
   "Cristo Atlético B":"Cristo Atlético", "CF Baltanás":"CD Baltanás",
-  "CF Venta de Baños":"Venta de Baños CF", "Atlético Aguilar":"CD Aguilar",
+  "CF Venta de Baños":"Venta de Baños CF", "Atlético Aguilar":"CD Atlético Aguilar", "CD Aguilar":"CD Atlético Aguilar",
   "AD Castilla Dueñas":"CD Dueñas", "Palencia CF B":"Palencia CF",
   "CF Briviesca Norpetrol":"CF Briviesca", "CyD Cebrereña":"CD Cebrereña",
   "CD Palencia Cristo Atlético B":"Cristo Atlético"
@@ -1802,23 +1802,23 @@ function escudoHTML(nombre, clase='crest'){
 // ===== CLASIFICACIÓN 1ª PROVINCIAL 26/27 (editable tras cada jornada) =====
 // Actualiza pj/pg/pe/pp/gf/gc/pts y reordena tras cada jornada; la web pinta sola.
 const CLASIFICACION = [
-  { equipo:"CD Villalobón",        pj:12, pg:9, pe:1, pp:2, gf:28, gc:10, pts:28 },
-  { equipo:"UP Palencia", propio:true, pj:11, pg:7, pe:4, pp:0, gf:28, gc:11, pts:25 },
-  { equipo:"Venta de Baños CF",    pj:11, pg:8, pe:1, pp:2, gf:26, gc:9, pts:25 },
-  { equipo:"CD Velilla",           pj:11, pg:8, pe:1, pp:2, gf:26, gc:15, pts:25 },
-  { equipo:"UP Barruelo",          pj:11, pg:7, pe:1, pp:3, gf:38, gc:21, pts:22 },
-  { equipo:"AD Villada",           pj:11, pg:6, pe:4, pp:1, gf:28, gc:14, pts:22 },
-  { equipo:"CD Cervera",           pj:12, pg:5, pe:3, pp:4, gf:26, gc:22, pts:18 },
-  { equipo:"CD Carrión",           pj:10, pg:4, pe:4, pp:2, gf:32, gc:17, pts:16 },
-  { equipo:"CD Monzón",            pj:11, pg:5, pe:1, pp:5, gf:24, gc:26, pts:16 },
-  { equipo:"CD Saldaña",           pj:10, pg:4, pe:3, pp:3, gf:21, gc:14, pts:15 },
-  { equipo:"CD Dueñas",            pj:11, pg:4, pe:1, pp:6, gf:24, gc:26, pts:13 },
-  { equipo:"CD Aguilar",           pj:12, pg:3, pe:1, pp:8, gf:18, gc:33, pts:10 },
-  { equipo:"CD Jóvenes Promesas",  pj:11, pg:3, pe:1, pp:7, gf:18, gc:33, pts:10 },
-  { equipo:"CD Baltanás",          pj:11, pg:2, pe:2, pp:7, gf:20, gc:32, pts:8 },
-  { equipo:"CD Grijota",           pj:11, pg:2, pe:1, pp:8, gf:17, gc:30, pts:7 },
-  { equipo:"CDFC Paredes",         pj:11, pg:1, pe:1, pp:9, gf:13, gc:35, pts:4 },
-  { equipo:"CD Guardo",            pj:11, pg:1, pe:0, pp:10, gf:15, gc:54, pts:3 }
+  { equipo:"CD Villalobón", pj:13, pg:10, pe:1, pp:2, gf:31, gc:12, pts:31 },
+  { equipo:"UP Palencia", propio:true, pj:12, pg:8, pe:4, pp:0, gf:30, gc:11, pts:28 },
+  { equipo:"Venta de Baños CF", pj:12, pg:9, pe:1, pp:2, gf:27, gc:9, pts:28 },
+  { equipo:"CD Velilla", pj:12, pg:8, pe:1, pp:3, gf:26, gc:20, pts:25 },
+  { equipo:"CD Carrión", pj:12, pg:6, pe:4, pp:2, gf:40, gc:18, pts:22 },
+  { equipo:"UP Barruelo", pj:12, pg:7, pe:1, pp:4, gf:39, gc:23, pts:22 },
+  { equipo:"AD Villada", pj:12, pg:6, pe:4, pp:2, gf:28, gc:15, pts:22 },
+  { equipo:"CD Cervera", pj:13, pg:6, pe:3, pp:4, gf:33, gc:23, pts:21 },
+  { equipo:"CD Saldaña", pj:12, pg:5, pe:3, pp:4, gf:25, gc:18, pts:18 },
+  { equipo:"CD Monzón", pj:12, pg:5, pe:2, pp:5, gf:26, gc:28, pts:17 },
+  { equipo:"CD Dueñas", pj:12, pg:5, pe:1, pp:6, gf:29, gc:26, pts:16 },
+  { equipo:"CD Atlético Aguilar", pj:13, pg:4, pe:1, pp:8, gf:23, gc:35, pts:13 },
+  { equipo:"CD Jóvenes Promesas", pj:13, pg:3, pe:1, pp:9, gf:19, gc:38, pts:10 },
+  { equipo:"CD Baltanás", pj:12, pg:2, pe:2, pp:8, gf:22, gc:37, pts:8 },
+  { equipo:"CD Grijota", pj:12, pg:2, pe:1, pp:9, gf:17, gc:35, pts:7 },
+  { equipo:"CDFC Paredes", pj:12, pg:1, pe:2, pp:9, gf:15, gc:37, pts:5 },
+  { equipo:"CD Guardo", pj:12, pg:1, pe:0, pp:11, gf:16, gc:61, pts:3 }
 ].map((e,i)=>({ pos:i+1, pj:0, pg:0, pe:0, pp:0, gf:0, gc:0, pts:0, ...e }));
 // ===== RESULTADOS DE TODAS LAS JORNADAS (fuente: actas RFCyLF) =====
 // Formato: [local, goles local, goles visitante, visitante]. Se añade cada jornada al recibir las actas.
@@ -1828,7 +1828,7 @@ const RESULTADOS = {
    ["CDFC Paredes",0,4,"CD Saldaña"],
    ["CD Villalobón",3,1,"UP Barruelo"],
    ["CD Guardo",2,3,"CD Grijota"],
-   ["CD Aguilar",1,2,"AD Villada"],
+   ["CD Atlético Aguilar",1,2,"AD Villada"],
    ["CD Jóvenes Promesas",0,3,"Venta de Baños CF"],
    ["CD Monzón",3,1,"CD Cervera"],
    ["CD Carrión",7,0,"CD Baltanás"]
@@ -1836,7 +1836,7 @@ const RESULTADOS = {
   2: { partidos:[
    ["UP Palencia",2,2,"CD Carrión"],
    ["CD Saldaña",0,0,"CD Dueñas"],
-   ["Venta de Baños CF",1,0,"CD Aguilar"],
+   ["Venta de Baños CF",1,0,"CD Atlético Aguilar"],
    ["UP Barruelo",4,1,"CD Jóvenes Promesas"],
    ["CD Cervera",0,2,"CD Villalobón"],
    ["CD Baltanás",3,3,"CD Monzón"],
@@ -1849,13 +1849,13 @@ const RESULTADOS = {
    ["CD Monzón",2,3,"CD Villalobón"],
    ["AD Villada",6,1,"CD Grijota"],
    ["CD Carrión",2,2,"CD Saldaña"],
-   ["CD Aguilar",2,6,"UP Barruelo"],
+   ["CD Atlético Aguilar",2,6,"UP Barruelo"],
    ["CD Velilla",2,1,"Venta de Baños CF"],
    ["CD Jóvenes Promesas",1,4,"CD Cervera"]
   ], descansa:"CDFC Paredes" },
   4: { partidos:[
    ["UP Palencia",5,1,"CD Monzón"],
-   ["CD Cervera",4,1,"CD Aguilar"],
+   ["CD Cervera",4,1,"CD Atlético Aguilar"],
    ["UP Barruelo",2,3,"CD Velilla"],
    ["CD Villalobón",7,0,"CD Jóvenes Promesas"],
    ["CD Saldaña",4,0,"CD Baltanás"],
@@ -1871,7 +1871,7 @@ const RESULTADOS = {
    ["CD Baltanás",8,0,"CD Guardo"],
    ["CD Dueñas",4,0,"AD Villada"],
    ["CDFC Paredes",1,6,"Venta de Baños CF"],
-   ["CD Aguilar",0,4,"CD Villalobón"]
+   ["CD Atlético Aguilar",0,4,"CD Villalobón"]
   ], descansa:"CD Carrión" },
   6: { partidos:[
    ["CD Guardo",0,5,"UP Palencia"],
@@ -1881,7 +1881,7 @@ const RESULTADOS = {
    ["CD Cervera",2,2,"CD Grijota"],
    ["Venta de Baños CF",3,0,"CD Dueñas"],
    ["AD Villada",2,2,"CD Carrión"],
-   ["CD Jóvenes Promesas",3,3,"CD Aguilar"]
+   ["CD Jóvenes Promesas",3,3,"CD Atlético Aguilar"]
   ], descansa:"CD Baltanás" },
   7: { partidos:[
    ["CD Grijota",0,2,"CD Villalobón"],
@@ -1889,14 +1889,14 @@ const RESULTADOS = {
    ["CD Baltanás",1,1,"AD Villada"],
    ["CD Saldaña",4,1,"CD Guardo"],
    ["CD Carrión",3,1,"Venta de Baños CF"],
-   ["CD Monzón",3,1,"CD Aguilar"],
+   ["CD Monzón",3,1,"CD Atlético Aguilar"],
    ["CD Velilla",3,0,"CD Jóvenes Promesas"],
    ["CDFC Paredes",2,2,"CD Cervera"]
   ], descansa:"UP Palencia · El Carejas Paredes–Cervera, suspendido en el 85' por falta de luz, se dio por finalizado con 2–2" },
   8: { partidos:[
    ["AD Villada",2,2,"UP Palencia"],
    ["CD Cervera",3,1,"CD Dueñas"],
-   ["CD Aguilar",1,0,"CD Velilla"],
+   ["CD Atlético Aguilar",1,0,"CD Velilla"],
    ["CD Villalobón",2,0,"CDFC Paredes"],
    ["Venta de Baños CF",3,2,"CD Baltanás"],
    ["UP Barruelo",4,4,"CD Carrión"],
@@ -1905,7 +1905,7 @@ const RESULTADOS = {
   ], descansa:"CD Saldaña" },
   9: { partidos:[
    ["UP Palencia",1,1,"Venta de Baños CF"],
-   ["CD Grijota",3,0,"CD Aguilar"],
+   ["CD Grijota",3,0,"CD Atlético Aguilar"],
    ["CD Saldaña",0,3,"AD Villada"],
    ["CD Dueñas",3,0,"CD Villalobón"],
    ["CD Monzón",3,1,"CD Velilla"],
@@ -1921,28 +1921,38 @@ const RESULTADOS = {
    ["Venta de Baños CF",1,0,"CD Saldaña"],
    ["AD Villada",7,0,"CD Guardo"],
    ["CD Jóvenes Promesas",1,3,"CD Dueñas"],
-   ["CD Aguilar",6,2,"CDFC Paredes"]
+   ["CD Atlético Aguilar",6,2,"CDFC Paredes"]
   ], descansa:"CD Monzón" },
   11: { partidos:[
    ["UP Palencia",1,0,"CD Cervera"],
-   ["CD Dueñas",0,3,"CD Aguilar"],
+   ["CD Dueñas",0,3,"CD Atlético Aguilar"],
    ["CD Baltanás",1,2,"CD Villalobón"],
    ["CD Monzón",3,2,"CD Grijota"],
    ["CDFC Paredes",2,3,"CD Velilla"],
    ["CD Guardo",0,3,"Venta de Baños CF"],
-   ["CD Saldaña",null,null,"UP Barruelo"],
-   ["CD Carrión",null,null,"CD Jóvenes Promesas"]
-  ], descansa:"AD Villada · Saldaña–Barruelo y Carrión–Jóvenes Promesas, aplazados por lluvia" },
+   ["CD Saldaña",2,1,"UP Barruelo"],
+   ["CD Carrión",3,1,"CD Jóvenes Promesas"]
+  ], descansa:"AD Villada · Saldaña–Barruelo y Carrión–Jóvenes Promesas se aplazaron por lluvia y se jugaron el 8 de diciembre" },
   12: { partidos:[
    ["CD Villalobón",0,0,"UP Palencia"],
    ["CD Cervera",3,3,"CD Saldaña"],
-   ["CD Aguilar",0,5,"CD Carrión"],
+   ["CD Atlético Aguilar",0,5,"CD Carrión"],
    ["CD Grijota",1,3,"CDFC Paredes"],
    ["CD Velilla",6,1,"CD Dueñas"],
    ["AD Villada",2,1,"CD Monzón"],
    ["CD Jóvenes Promesas",1,2,"CD Baltanás"],
    ["UP Barruelo",7,2,"CD Guardo"]
-  ], descansa:"Venta de Baños CF" }
+  ], descansa:"Venta de Baños CF" },
+  13: { partidos:[
+   ["UP Palencia",2,0,"CD Jóvenes Promesas"],
+   ["CD Monzón",2,2,"CDFC Paredes"],
+   ["CD Dueñas",5,0,"CD Grijota"],
+   ["CD Carrión",5,0,"CD Velilla"],
+   ["CD Saldaña",2,3,"CD Villalobón"],
+   ["CD Guardo",1,7,"CD Cervera"],
+   ["CD Baltanás",2,5,"CD Atlético Aguilar"],
+   ["AD Villada",0,1,"Venta de Baños CF"]
+  ], descansa:"UP Barruelo" }
 };
 (function pintarJornadas(){
   const grid = document.getElementById('jor-grid'); if(!grid) return;
@@ -2000,8 +2010,8 @@ const LIGA = [
   { j:10, fecha:"2026-11-14", hora:"16:00", campo:"C.M. La Pedrosa", arbitro:"Marcos Ortega Herrero", rival:"UP Barruelo", local:false, gf:2, gc:0 },
   { j:11, fecha:"2026-11-22", hora:"16:00", campo:"Campo Sergio Asenjo 2", arbitro:"Iulian Luta", rival:"CD Cervera", local:true, gf:1, gc:0 },
   { j:12, fecha:"2026-11-28", hora:"16:00", campo:"C.M. Iván Helguera", arbitro:"Jorge García Rojo", rival:"CD Villalobón", local:false, gf:0, gc:0 },
-  { j:13, fecha:"2026-12-13", hora:"15:45", campo:"Campo Sergio Asenjo 2", rival:"CD Jóvenes Promesas", local:true, gf:null, gc:null },
-  { j:14, fecha:"2026-12-20", campo:"C.M.D. Alberto Fernández", rival:"CD Aguilar", local:false, gf:null, gc:null },
+  { j:13, fecha:"2026-12-13", hora:"15:45", campo:"Campo Sergio Asenjo 2", arbitro:"Gonzalo de la Rosa Fernández", rival:"CD Jóvenes Promesas", local:true, gf:2, gc:0 },
+  { j:14, fecha:"2026-12-20", campo:"C.M.D. Alberto Fernández", rival:"CD Atlético Aguilar", local:false, gf:null, gc:null },
   { j:15, fecha:"2027-01-10", rival:"CD Velilla", local:true, gf:null, gc:null },
   { j:16, fecha:"2027-01-17", campo:"C.M.D. Antonio Rodrigo", rival:"CD Grijota", local:false, gf:null, gc:null },
   { j:17, fecha:"2027-01-24", rival:"CDFC Paredes", local:true, gf:null, gc:null },
@@ -2018,7 +2028,7 @@ const LIGA = [
   { j:28, fecha:"2027-04-18", campo:"C.M. La Bárcena", rival:"CD Cervera", local:false, gf:null, gc:null },
   { j:29, fecha:"2027-04-25", rival:"CD Villalobón", local:true, gf:null, gc:null },
   { j:30, fecha:"2027-05-02", campo:"C.M. Sergio Asenjo 2", rival:"CD Jóvenes Promesas", local:false, gf:null, gc:null },
-  { j:31, fecha:"2027-05-09", rival:"CD Aguilar", local:true, gf:null, gc:null },
+  { j:31, fecha:"2027-05-09", rival:"CD Atlético Aguilar", local:true, gf:null, gc:null },
   { j:32, fecha:"2027-05-16", campo:"C.M. La Serna", rival:"CD Velilla", local:false, gf:null, gc:null },
   { j:33, fecha:"2027-05-23", rival:"CD Grijota", local:true, gf:null, gc:null },
   { j:34, fecha:"2027-05-30", campo:"C.M. Paredes", rival:"CDFC Paredes", local:false, gf:null, gc:null },
@@ -2107,7 +2117,10 @@ const EVENTOS = [
   { dia:22, mes:11, tipo:"partido", hora:"16:00", rival:"CD Cervera", campo:"Campo Sergio Asenjo 2", local:true, nota:"Liga · Jornada 11", jornada:11, arbitro:"Iulian Luta",
    resultado:"1–0", goles:"Dela (p.)" },
   { dia:28, mes:11, tipo:"partido", hora:"16:00", rival:"CD Villalobón", campo:"C.M. Iván Helguera", local:false, nota:"Liga · Jornada 12", jornada:12, arbitro:"Jorge García Rojo",
-   resultado:"0–0" }
+   resultado:"0–0",
+   galeria:"https://www.instagram.com/p/DgVt55YjYZSeOELMDwuBnSLzyTVXqq0_eROukE0/" },
+  { dia:13, mes:12, tipo:"partido", hora:"15:45", rival:"CD Jóvenes Promesas", campo:"Campo Sergio Asenjo 2", local:true, nota:"Liga · Jornada 13", jornada:13, arbitro:"Gonzalo de la Rosa Fernández",
+   resultado:"2–0", goles:"Marco y Omar" }
 ];
 // El Memorial Ana García Gil es el torneo propio del club: homenaje a una
 // compañera fundadora y colaboradora fallecida de cáncer muy joven.
@@ -2744,7 +2757,7 @@ const TEMPORADAS = [
    ["CD Monzón",57,34,18,3,13,75,52],["CD Saldaña",55,34,16,7,11,70,42],
    ["CD Baltanás",55,34,16,7,11,71,58],["CD Dueñas",47,34,15,2,17,63,79],
    ["UP Barruelo",41,34,12,5,17,67,103],["CD Jóvenes Promesas",39,34,12,3,19,68,85],
-   ["CD Aguilar",37,34,10,7,17,53,80],["CDFC Paredes",36,34,9,9,16,48,74],
+   ["CD Atlético Aguilar",37,34,10,7,17,53,80],["CDFC Paredes",36,34,9,9,16,48,74],
    ["CD Herrera de Pisuerga",32,34,9,5,20,52,99],["CD Grijota",29,34,8,5,21,55,87],
    ["Palencia CF B",11,34,3,5,26,33,101],["CD Guardo",9,34,2,3,29,30,140]]
   },
@@ -3010,13 +3023,13 @@ function panelTemporada(i){
 }
 // ===== TEMPORADA EN CURSO 26/27 (se construye sola desde LIGA, RESULTADOS y CLASIFICACION) =====
 // STATS_ACTUAL: [nombre, partidos jugados, titularidades, goles (negativo = encajados del portero), amarillas, rojas]
-// Fuente: actas RFCyLF J1–J8 y J10–J12 completas + goles y tarjetas de la J9 (Dela 80'; amarillas Sergio y Ricky). PJ y titularidades de la J9 pendientes del acta completa.
+// Fuente: actas RFCyLF J1–J8 y J10–J13 completas + goles y tarjetas de la J9 (Dela 80'; amarillas Sergio y Ricky). PJ y titularidades de la J9 pendientes del acta completa.
 const STATS_ACTUAL = [
-  ["Dela",9,9,7,1,0],["Erik Pedrejón",9,7,4,1,0],["Juan Pablo",10,7,4,2,0],["Ricky",9,3,3,1,0],["Ángel",10,5,3,1,0],
-  ["Adrián Pereira",2,2,2,0,0],["Iker Fernández",10,2,2,2,0],["Mario",10,10,1,1,0],["Marco García",7,4,1,2,0],
-  ["Víctor",8,8,0,1,0],["Sergio",10,10,0,1,0],["Volodymyr Sofiichuk",10,10,0,1,0],["Omar Machón",7,7,0,0,0],
-  ["Aitor Fernández",9,5,0,0,0],["Yimbo",8,7,1,4,1],["Piqué",5,4,0,0,0],["Alejandro Ñaño",2,0,0,0,0],
-  ["Daniel Santiso",1,0,0,0,0],["Raimundo Mitogo",4,0,0,1,0],["Nieto",8,7,-8,0,0],["Manuel Paredes",3,3,-2,0,0]
+  ["Dela",10,10,7,1,0],["Erik Pedrejón",10,7,4,1,1],["Juan Pablo",11,8,4,2,0],["Ricky",10,3,3,1,0],["Ángel",11,6,3,1,0],
+  ["Adrián Pereira",2,2,2,0,0],["Iker Fernández",11,3,2,2,0],["Mario",11,10,1,1,0],["Marco García",8,5,2,2,0],
+  ["Víctor",9,9,0,1,0],["Sergio",11,11,0,1,0],["Volodymyr Sofiichuk",11,11,0,1,0],["Omar Machón",8,7,1,0,0],
+  ["Aitor Fernández",10,6,0,0,0],["Yimbo",9,8,1,4,1],["Piqué",5,4,0,0,0],["Alejandro Ñaño",2,0,0,0,0],
+  ["Daniel Santiso",1,0,0,0,0],["Raimundo Mitogo",5,0,0,1,0],["Nieto",9,8,-8,0,0],["Manuel Paredes",3,3,-2,0,0]
 ];
 (function temporadaActual(){
   if(typeof LIGA==='undefined' || typeof CLASIFICACION==='undefined') return;
@@ -3199,7 +3212,7 @@ const vMarco = document.querySelector('.vid-marco');
 document.getElementById('vprev').addEventListener('click',()=>vMarco.scrollBy({left:-596,behavior:'smooth'}));
 document.getElementById('vnext').addEventListener('click',()=>vMarco.scrollBy({left:596,behavior:'smooth'}));
 // Escudo del rival en el último resultado
-document.getElementById('res-rival-escudo').innerHTML = escudoHTML('CD Villalobón','crest');
+document.getElementById('res-rival-escudo').innerHTML = escudoHTML('CD Jóvenes Promesas','crest');
 // ===== TIENDA =====
 // Enlace al perfil de PayPal del club (paypal.me/...). Pégalo aquí y aparecerá
 // el botón de pago junto a cada camiseta. Si se deja vacío, solo se muestra "Reservar".
