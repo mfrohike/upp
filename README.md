@@ -2011,7 +2011,7 @@ const LIGA = [
   { j:11, fecha:"2026-11-22", hora:"16:00", campo:"Campo Sergio Asenjo 2", arbitro:"Iulian Luta", rival:"CD Cervera", local:true, gf:1, gc:0 },
   { j:12, fecha:"2026-11-28", hora:"16:00", campo:"C.M. Iván Helguera", arbitro:"Jorge García Rojo", rival:"CD Villalobón", local:false, gf:0, gc:0 },
   { j:13, fecha:"2026-12-13", hora:"15:45", campo:"Campo Sergio Asenjo 2", arbitro:"Gonzalo de la Rosa Fernández", rival:"CD Jóvenes Promesas", local:true, gf:2, gc:0 },
-  { j:14, fecha:"2026-12-20", campo:"C.M.D. Alberto Fernández", rival:"CD Atlético Aguilar", local:false, gf:null, gc:null },
+  { j:14, fecha:"2026-12-19", hora:"16:00", campo:"C.M.D. Alberto Fernández", rival:"CD Atlético Aguilar", local:false, gf:null, gc:null },
   { j:15, fecha:"2027-01-10", rival:"CD Velilla", local:true, gf:null, gc:null },
   { j:16, fecha:"2027-01-17", campo:"C.M.D. Antonio Rodrigo", rival:"CD Grijota", local:false, gf:null, gc:null },
   { j:17, fecha:"2027-01-24", rival:"CDFC Paredes", local:true, gf:null, gc:null },
